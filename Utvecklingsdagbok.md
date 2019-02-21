@@ -1,5 +1,20 @@
 **Datum**
 
+2019-02-21
+
+**Vad jag gjort**
+
+Jag har gjort nästan allt som var kvar att göra bortsett från några små detaljer.
+**Vilka problem jag haft**
+
+Jag hade inga större problem, de jag stötte på löstes snabbt!
+
+**Vad jag ska göra nästa gång**
+
+Jag ska göra så att de nyaste inläggen hamnar längst upp samt förhoppningsvis göra så att man kan lägga till bilder i bloggen. Om tid finns kan jag även finslipa css.
+
+**Datum**
+
 2019-02-07
 
 **Vad jag gjort**
