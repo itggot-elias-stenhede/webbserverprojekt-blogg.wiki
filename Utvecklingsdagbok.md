@@ -11,7 +11,7 @@ Jag hade inga större problem, de jag stötte på löstes snabbt!
 
 **Vad jag ska göra nästa gång**
 
-Jag ska göra så att de nyaste inläggen hamnar längst upp samt förhoppningsvis göra så att man kan lägga till bilder i bloggen. Om tid finns kan jag även finslipa css.
+Jag ska göra så att de nyaste inläggen hamnar längst upp samt förhoppningsvis göra så att man kan lägga till bilder i bloggen. Om tid finns kan jag även finslipa css. Ett annat problem som finns är att om man försöker registrera en ny användare med samma användarnamn så blir det problem.
 
 **Datum**
 
