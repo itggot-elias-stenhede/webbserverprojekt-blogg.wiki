@@ -1,3 +1,9 @@
+**Datum**
+
+2019-03-07
+
+**Vad var svårt**
+
 Det var svårt att byta lösenord.
 
 **Vad jag ska göra nästa gång**
@@ -11,6 +17,7 @@ Jag ska göra så att man kan lägga in bilder i inläggen och eventuellt i prof
 **Vad jag gjort**
 
 Jag har gjort nästan allt som var kvar att göra bortsett från några små detaljer.
+
 **Vilka problem jag haft**
 
 Jag hade inga större problem, de jag stötte på löstes snabbt!
