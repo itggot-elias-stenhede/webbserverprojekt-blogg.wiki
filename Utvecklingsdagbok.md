@@ -1,3 +1,9 @@
+Det var svårt att byta lösenord.
+
+**Vad jag ska göra nästa gång**
+
+Jag ska göra så att man kan lägga in bilder i inläggen och eventuellt i profilen. Jag ska också göra så att man inte kan registrera en användare med samma användarnamn som redan finns (krasch sker i nuläget). Det skulle också vara bra om UserId infördes för att namnbyte ska kunna ske på ett bättre sätt.
+
 **Datum**
 
 2019-02-21
