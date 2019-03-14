@@ -1,5 +1,17 @@
 **Datum**
 
+2019-03-14
+
+**Vad var svårt**
+
+Sekvensdiagram
+
+**Vad jag ska göra nästa gång**
+
+Jag ska börja på mitt nya projekt.
+
+**Datum**
+
 2019-03-07
 
 **Vad var svårt**
